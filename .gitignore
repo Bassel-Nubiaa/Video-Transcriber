@@ -1,0 +1,16 @@
+# Videos, audio and transcripts stay local
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.txt
+*.zip
+
+# Editor and notebook leftovers
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
